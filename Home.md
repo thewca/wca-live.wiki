@@ -1,3 +1,3 @@
 ## Welcome to WCA Live Wiki!
 
-- [Guide](guide)
+If you're an organizer/delegate looking how to get started with WCA Live, check out the quick [Guide](guide).
