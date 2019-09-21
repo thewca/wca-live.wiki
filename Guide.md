@@ -8,7 +8,7 @@ Well, [Sign in](https://live.worldcubeassociation.org/admin) to the admin sectio
 
 Sure, currently the recommended way is to use [Groupifier](https://groupifier.jonatanklosko.com). Before generating scorecards for subsequent rounds make sure to open the appropriate rounds and **synchronize** within WCA Live, so the tool knows competitors for that round.
 
-*Note: Groupifier is a standalone app, so any alternative could be use in its place as long as it talks to the WCA website in the standardized way. In the future there may even be an app dedicated to scorecards (with many designs) and separate apps for managing groups.*
+*Note: Groupifier is a standalone app, so any alternative could be used in its place as long as it talks to the WCA website in the standardized way. In the future there may even be an app dedicated to scorecards (with many designs) and separate apps for managing groups.*
 
 ### Right! But how do I actually submit results to the WRT?
 
