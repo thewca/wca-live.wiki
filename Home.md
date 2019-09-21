@@ -1,3 +1,3 @@
-### Welcome to WCA Live Wiki!
+## Welcome to WCA Live Wiki!
 
 - [Guide](guide)
