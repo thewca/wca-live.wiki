@@ -58,4 +58,4 @@ POST https://live.worldcubeassociation.org/api/enter-results
 }
 ```
 
-This endpoint replaces all attempts for the specified competitors.
+This endpoint replaces all attempts for the specified competitors. Note that trailing skipped attempt results (value `0`) must be omitted.
